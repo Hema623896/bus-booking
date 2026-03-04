@@ -1,0 +1,22 @@
+export const cities = [
+  "Chennai",
+  "Bengaluru",
+  "Coimbatore",
+  "Madurai",
+  "Trichy",
+  "Salem",
+  "Hyderabad",
+  "Vijayawada",
+  "Kochi",
+  "Thiruvananthapuram",
+  "Mumbai",
+  "Pune",
+  "Delhi",
+  "Kolkata",
+  "Ahmedabad",
+  "Jaipur",
+  "Mysore",
+  "Erode",
+  "Tirunelveli",
+  "Goa"
+];
